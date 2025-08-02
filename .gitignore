@@ -87,4 +87,4 @@ $RECYCLE.BIN/
 *.log
 
 # Interim results
-*.csv
+segment*.csv
